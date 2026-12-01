@@ -1,4 +1,4 @@
-# Slay-oT-Project
+# Slay-oT-Project !
 
 # Concept
 Analyse du comportement des étudiants à leur bureau pour leur fournir des données sur leurs habitudes et leur environnement pour les aider à l'améliorer.
