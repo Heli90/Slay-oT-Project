@@ -14,10 +14,10 @@ Application desktop (et mobile ?) qui récolte les données des différents capt
 # préparation présentation 8 décembre
 
 ## global analysys why it could be important
-millions of stutend over the world, many spending hours behind their computers 
-impact on performance and focus 
-impact on health 
-analysis of habits : allow to advise each student personnaly and underestand better the behavior on a global scale
+millions of stutend over the world, many spending hours behind their computers.  
+impact on performance and focus   
+impact on health   
+analysis of habits : allow to advise each student personnaly and underestand better the behavior on a global scale. 
 
 ## explain exactly what we want to do
 use of differents sensors to collect data on a student's posture and focus while working, to then provide advises 
