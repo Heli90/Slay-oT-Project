@@ -9,3 +9,20 @@ Capteur de température
 
 ## Récolte et utilisation des données
 Application desktop (et mobile ?) qui récolte les données des différents capteurs. Un algorithme [À DÉTERMINER] les traites pour déduire des conseils d'amélioration. L'application fournit finalement à l'utilisateur deux pages : une du pure statistiques et une de conseil. 
+
+
+# préparation présentation 8 décembre
+
+## global analysys why it could be important
+millions of stutend over the world, many spending hours behind their computers 
+impact on performance and focus 
+impact on health 
+analysis of habits : allow to advise each student personnaly and underestand better the behavior on a global scale
+
+## explain exactly what we want to do
+use of differents sensors to collect data on a student's posture and focus while working, to then provide advises 
+posture : camera of laptop, pressure sensors in the chair --> suggestions on how to seat better
+movement : movement/pressure sensors --> regular reminders to move if it's not the case
+eyesight : camera --> recommandations to unfocus (look away from the laptop) once in a while
+focus : camera and movement sensors --> learn about your attention span (when you unfocus/fall asleep, when you move around a lot) and advises you breaks when you need them
+wrists conforts : a carpet that detects touch under the computer --> evaluates the position of your wrists and tells you what to change
