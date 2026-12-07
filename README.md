@@ -26,3 +26,17 @@ movement : movement/pressure sensors --> regular reminders to move if it's not t
 eyesight : camera --> recommandations to unfocus (look away from the laptop) once in a while. 
 focus : camera and movement sensors --> learn about your attention span (when you unfocus/fall asleep, when you move around a lot) and advises you breaks when you need them. 
 wrists conforts : a carpet that detects touch under the computer --> evaluates the position of your wrists and tells you what to change. 
+
+## the role of each person
+
+## technical design
+
+## plan for the next 2 months
+1) until 14 December --> Assume an creative IoT application, and do a background study on the importance of your selected topic
+2) until 4 January --> Design its own, most suitable IoT architecture using the 6-layer design.
+3) until 25 January --> Perform various tests (Theoretically or quantitatively) through comparison to JUSTIFY that this is a good architecture
+4) until 2 February --> Do a self-limitation analysis to understand that there is never a one-size-fits-all solution.
+<img width="1306" height="159" alt="image" src="https://github.com/user-attachments/assets/65553cfb-f6e2-4811-98c1-0c0edc7ad856" />
+
+
+
