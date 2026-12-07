@@ -36,7 +36,6 @@ wrists conforts : a carpet that detects touch under the computer --> evaluates t
 2) until 4 January --> Design its own, most suitable IoT architecture using the 6-layer design.
 3) until 25 January --> Perform various tests (Theoretically or quantitatively) through comparison to JUSTIFY that this is a good architecture
 4) until 2 February --> Do a self-limitation analysis to understand that there is never a one-size-fits-all solution.
-<img width="1306" height="159" alt="image" src="https://github.com/user-attachments/assets/65553cfb-f6e2-4811-98c1-0c0edc7ad856" />
 
 
 
