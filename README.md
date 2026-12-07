@@ -28,6 +28,18 @@ focus : camera and movement sensors --> learn about your attention span (when yo
 wrists conforts : a carpet that detects touch under the computer --> evaluates the position of your wrists and tells you what to change. 
 
 ## the role of each person
+4 members : Jeanne HARTWEG, Gabriel VALENTE, Louis DUGRÉ, Hélias GODARD--DELONGEAS (role 2)
+
+The roles :
+- (Role 1) Respo sensors : choice of the sensors and data sending ;
+- (Role 2) Respo Platform and Thingsboard : test and simulations of the architecture ;
+- (Role 3) Respo Data and algorithm : implementation of algorithm(s) to turn the data into statitics and advices for the user ;
+- (Role 4) Respo Software and coordination : construction of the site / app.
+
+What everyone must do : 
+- assess security and RGPD issues inherent to each role;
+- help redacting report and coordinate with the others
+
 
 ## technical design
 
