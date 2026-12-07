@@ -43,6 +43,14 @@ What everyone must do :
 
 ## technical design
 
+| Elements | Ideas | Issues / Choices to make |
+| --- | --- | --- |
+| Sensors | Computer Camera, Pressure sensors | --- |
+| Communication | 15.4, BLE, Wi-Fi ?| --- |
+| Plateform | Thingsboard ? | --- |
+| Analysis |  | Faut choisir un algorithm ? Est-ce qu'on fait tourner un IA ? |
+| Software | Desktop | Mobile application ? |
+
 ## plan for the next 2 months
 1) until 14 December --> Assume an creative IoT application, and do a background study on the importance of your selected topic
 2) until 4 January --> Design its own, most suitable IoT architecture using the 6-layer design.
