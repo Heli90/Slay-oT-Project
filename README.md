@@ -43,8 +43,8 @@ wrists conforts : a carpet that detects touch under the computer --> evaluates t
 The roles :
 - (Role 1) Respo sensors : choice of the sensors and data sending — **Jeanne HARTWEG**
 - (Role 2) Respo Platform and Thingsboard : test and simulations of the architecture — **Hélias GODARD--DELONGEAS**
-- (Role 3) Respo Data and algorithm : implementation of algorithm(s) to turn the data into statitics and advices for the user — **Louis DUGRÉ**
-- (Role 4) Respo Software and coordination : construction of the site / app — **Gabriel VALENTE**
+- (Role 3) Respo Data and algorithm : implementation of algorithm(s) to turn the data into statitics and advices for the user — **Gabriel VALENTE**
+- (Role 4) Respo Software and coordination : construction of the site / app — **Louis DUGRÉ**
 
 What everyone must do : 
 - assess security and RGPD issues inherent to each role;
@@ -150,30 +150,30 @@ More detailed per-milestone plan :
 - Submit this project definition (done with the 8 December proposal).
 - Jeanne : survey candidate sensors (camera-based pose estimation libs, pressure mats, phone APIs) and shortlist 2-3.
 - Hélias : install a self-hosted Thingsboard instance, connect one simulated device, learn MQTT data model.
-- Louis : literature review on posture/blink/break detection methods; decide rules-first vs ML-first.
-- Gabriel : wireframe the desktop app and dashboard (statistics page + advice page).
+- Gabriel : literature review on posture/blink/break detection methods; decide rules-first vs ML-first.
+- Louis : wireframe the desktop app and dashboard (statistics page + advice page).
 - All : write the background-study part of the report (why student wellbeing monitoring matters).
 
 ### Milestone 2 — Architecture design, 6 layers (→ 4 January)
 - Jeanne : order/prepare the physical sensors; define the data format each sensor emits.
 - Hélias : complete the Thingsboard data model (devices, telemetry, rules) ; document the 6-layer design.
-- Louis : implement the first deterministic rules (posture angle thresholds, blink rate, break detection).
-- Gabriel : build the data-agent skeleton on one machine (screen time + camera features) publishing to MQTT.
+- Gabriel : implement the first deterministic rules (posture angle thresholds, blink rate, break detection).
+- Louis : build the data-agent skeleton on one machine (screen time + camera features) publishing to MQTT.
 - All : define the SLA numbers (latency, privacy, battery) and the GDPR/security section.
 
 ### Milestone 3 — Tests & justification (→ 25 January)
 - Jeanne : bench the sensors (detection accuracy, sampling rate, power draw) with measured numbers.
 - Hélias : compare architectures (cloud Thingsboard vs local broker vs edge-first) on latency, bandwidth, cost ; quantitative comparison table.
-- Louis : evaluate advice quality (session replays, user tests) ; tune thresholds ; prototype one learning model.
-- Gabriel : integrate agent + dashboard end-to-end ; demo a partial pipeline (camera → posture metric → notification).
+- Gabriel : evaluate advice quality (session replays, user tests) ; tune thresholds ; prototype one learning model.
+- Louis : integrate agent + dashboard end-to-end ; demo a partial pipeline (camera → posture metric → notification).
 - All : start the final report ; prepare the 20-minute demo script.
 
 ### Milestone 4 — Self-limitation analysis & demo (→ 2 February)
 - All : write the self-limitation analysis (what the solution cannot do : one desk setup only, no medical diagnosis, camera privacy limits, sensor drift, cost, dependency on user compliance...).
 - Jeanne : prepare the physical demo setup (chair sensor + laptop camera).
 - Hélias : freeze the platform configuration for the demo ; record a fallback video in case of network issues.
-- Louis : make sure the advice pipeline works live on fresh data.
-- Gabriel : rehearse the 20-minute presentation and demo ; define future goals (mobile app, more sensors, cohort view).
+- Gabriel : make sure the advice pipeline works live on fresh data.
+- Louis : rehearse the 20-minute presentation and demo ; define future goals (mobile app, more sensors, cohort view).
 
 Final report due **16 February 2027** : detailed information on all aspects above, improvements made since the 8 December proposal and the 2 February demo, and a demo of the working prototype.
 
