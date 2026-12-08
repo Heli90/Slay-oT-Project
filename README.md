@@ -11,7 +11,7 @@ Analyse du comportement des étudiants à leur bureau pour leur fournir des donn
 - Logiciels desktop/mobile utilisés comme sources de données (temps d'écran, pauses)
 
 ## Récolte et utilisation des données
-Application desktop (et mobile ?) qui récolte les données des différents capteurs. Un algorithme les traites pour déduire des conseils d'amélioration. L'application fournit finalement à l'utilisateur deux pages : une du pure statistiques et une de conseil. 
+Application qui récolte les données des différents capteurs. Un algorithme les traites pour déduire des conseils d'amélioration. L'application fournit finalement à l'utilisateur deux pages : une du pure statistiques et une de conseil. 
 
 Data mining pipeline (detail in the Technical Design section):
 1. capture (on-device agents: camera, phone sensors, desktop usage tracking)
