@@ -5,7 +5,6 @@ Analyse du comportement des étudiants à leur bureau pour leur fournir des donn
 
 ## Capteurs
 - Caméra de l'ordinateur (posture, inclinaison des épaules, clignement des yeux, temps d'écran)
-- Capteur de température
 - Capteurs de pression (chaise / tapis sous le clavier)
 - Capteurs du smartphone (téléphone, bruit ambiant, hydratation, déplacement, sommeil)
 - Logiciels desktop/mobile utilisés comme sources de données (temps d'écran, pauses)
@@ -178,5 +177,11 @@ More detailed per-milestone plan :
 
 Final report due **16 February 2027** : detailed information on all aspects above, improvements made since the 8 December proposal and the 2 February demo, and a demo of the working prototype.
 
+# Actual project starts now
+## What we need from the teacher 
+2 cameras
 
+sensors : cameras, pressure sensors (velostat)
+
+warning : using pressure sensors means using a raspberry pi
 
