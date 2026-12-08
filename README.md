@@ -32,11 +32,11 @@ Data mining pipeline (detail in the Technical Design section):
 
 ## explain exactly what we want to do
 use of differents sensors to collect data on a student's posture and focus while working, to then provide advises   
-posture : camera of laptop, pressure sensors in the chair --> suggestions on how to seat better. 
-movement : movement/pressure sensors --> regular reminders to move if it's not the case.   
-eyesight : camera --> recommandations to unfocus (look away from the laptop) once in a while. 
-focus : camera and movement sensors --> learn about your attention span (when you unfocus/fall asleep, when you move around a lot) and advises you breaks when you need them. 
-wrists conforts : a carpet that detects touch under the computer --> evaluates the position of your wrists and tells you what to change. 
+posture : camera of laptop, pressure sensors in the chair --> suggestions on how to seat better.   
+movement : movement/pressure sensors --> regular reminders to move if it's not the case.     
+eyesight : camera --> recommandations to unfocus (look away from the laptop) once in a while.   
+focus : camera and movement sensors --> learn about your attention span (when you unfocus/fall asleep, when you move around a lot) and advises you breaks when you need them.    
+wrists conforts : a carpet that detects touch under the computer --> evaluates the position of your wrists and tells you what to change.    
 
 ## the role of each person
 4 members : Jeanne HARTWEG, Gabriel VALENTE, Louis DUGRÉ, Hélias GODARD--DELONGEAS (role 2)
