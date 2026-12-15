@@ -13,4 +13,5 @@ The tenant's mail used for this project is slayot@slay.fr and the password is IL
 Ce dossier contient des programmes de simulation pour vérifier le bon fonctionnement de Thingsboard.
 
 ### send_light.py
-Envoie des données 
+Utilisation classique : python3 -m send_light.py DEVICE_TOKEN\
+Envoie des données (valeurs lumineuses) à l'appareil identifié par DEVICE_TOKEN pour vérifier qu'il les reçoit bien et pour les traiter sur Thingboard.
