@@ -185,3 +185,10 @@ sensors : cameras, pressure sensors (velostat)
 
 warning : using pressure sensors means using a raspberry pi
 
+## What we will measure 
+camera to watch the eyes/ the head posture -> blink rate, eye focusing/unfocusing, redudancy for the spine/neck position,   
+camera to watch the legs/ feet -> how long since the last significant movement, position of the legs (some are hurtful)  
+camera to watch the posture from the side -> curvature of the back/spine/neck  
+pressure sensors on the chair -> where do we seat on the chair, for how long, redundancy for last movement  
+pressure sensors on the desk surface (for the wrist) -> gives informations about where we put our wrist on the table, can it gives us informations about our wrist ? position/orientation
+

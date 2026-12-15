@@ -1,0 +1,12 @@
+warning : using pressure sensors means using a raspberry pi
+
+how does that work ?
+https://www.raspberrypi-france.fr/guide/quest-ce-quun-raspberry-pi/ --> wifi and BLE
+
+https://components101.com/sensors/piezoelectric-sensor --> pressure sensor
+https://en.wikipedia.org/wiki/Velostat --> what we will use, it is used in shoes that light up
+https://www.mdpi.com/2571-5577/6/5/84 --> example of use of velostat
+https://www.youtube.com/watch?v=8SQOBF0_80Y --> tuto de comment l'utiliser
+
+problem : velostat impossible to find
+https://www.amazon.com/SF15-600-Pressure-Resistor-Electronics-Wearable/dp/B08SJ3722C/ref=sr_1_1?dib=eyJ2IjoiMSJ9.ih1BiWlpRy0jiZYgUe5j0-KdyH9BG3fHhkDrG5UHITmwNrrokXdCLZuJIMxJhm3o1RtGuB-FHk29yA5wa_9egA.z17cgeNi1P8koF_9Y447vrGQVbrSroYJFuQ_z7vLuno&dib_tag=se&keywords=velostat&qid=1797325217&sr=8-1 --> possible solution ? too sensitive (yes 10kg)?
