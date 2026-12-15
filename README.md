@@ -185,3 +185,10 @@ sensors : cameras, pressure sensors (velostat)
 
 warning : using pressure sensors means using a raspberry pi
 
+## What we will measure 
+camera to watch the eyes/ the head posture
+camera to watch the legs/ feet
+camera to watch the posture from the side
+pressure sensors on the chair
+pressure sensors on the desk surface (for the wrist)
+
