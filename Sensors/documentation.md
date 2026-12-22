@@ -25,3 +25,5 @@ Idea : we use the landmarks of ears, neck, shoulders to check if the back and th
 For the feet : we use data on the heel and toes placements
 
 Remaining issue : i'm not sure how to deduce the neck and back posture from the ears and shoulders placement
+
+https://huggingface.co/spaces/dfki-av/spinepose-demo -> a lot of points, including for the spine
